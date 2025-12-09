@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+}
+
+input{
+    color: #fff;
+    padding: 17px;
+    outline: none;
+    font-size: 30px;
+    font-family: 'Bebas Neue', cursive;
+    border-radius: 25%;
+}
+
+.num{
+    width: 64px;
+    height: 67px;
+}
+
+.text{
+    width: 160px;
+    height: 26px;
+    border-radius: 22px;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.text1{
+    width: 60px;
+    height: 60px;
+    border-radius: 22px;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 22px;
+    border: 1px solid #fff;
+}
+
+.main{
+    display: flex;
+    border: 1px solid #fff;
+    padding: 15px;
+    border-radius: 10%;
+}
+
+.maincolor{
+    background-color: #000;
+}
+
+.blue{
+    background-color: #0cd0cd;
+}
+
+.pin{
+    background-color: #cf1596;
+}
+
+.gre{
+    background-color: #aad800;
+}
+
+.pur{
+    background-color: #8c52ff;
+}
+
+.ora{
+    background-color: #fcb707;
+}
+
+/*Histórico*/
+.historico {
+    height: 150px;
+    padding: 0 30px;
+    font-family: 'Bebas Neue', cursive;
+    letter-spacing: 3px;
+}
+
+.operacoes {
+    color: white;
+    font-family: Arial;
+    padding-left: 20px;
+}
+
+li{
+    font-size: 20px;
+    margin-bottom: 7px;
+}
